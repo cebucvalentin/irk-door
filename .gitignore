@@ -1,0 +1,12 @@
+# Build output (firmware.bin embeds your WiFi/SIP credentials)
+.pio/
+
+# Editor config (contains absolute local paths)
+.vscode/
+
+# Your WiFi hotspot + SIP credentials. Copy src/secrets.example.h instead.
+src/secrets.h
+
+# Private write-ups
+docs/*.pdf
+docs/*.docx

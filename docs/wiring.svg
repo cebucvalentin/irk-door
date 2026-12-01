@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="900" height="620" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Smart Door: wiring</text>
+
+  <!-- ===== Power source ===== -->
+  <rect x="30" y="70" width="170" height="100" rx="10" fill="#eef1f5" stroke="#555" stroke-width="2"/>
+  <text x="115" y="105" text-anchor="middle" font-weight="bold" fill="#222">Power bank</text>
+  <text x="115" y="123" text-anchor="middle" font-size="11" fill="#555">(or laptop USB</text>
+  <text x="115" y="138" text-anchor="middle" font-size="11" fill="#555">while coding)</text>
+  <rect x="185" y="112" width="22" height="16" fill="#999" stroke="#555"/>
+
+  <path d="M207 120 H330" stroke="#888" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="268" y="110" text-anchor="middle" font-size="11" fill="#555">USB cable</text>
+
+  <!-- ===== ESP32-C3 ===== -->
+  <rect x="330" y="60" width="200" height="300" rx="8" fill="#1f4e79" stroke="#123" stroke-width="2"/>
+  <text x="430" y="200" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">ESP32-C3</text>
+  <text x="430" y="220" text-anchor="middle" font-size="11" fill="#cfe0f2">BOOT button = GPIO9</text>
+  <text x="430" y="235" text-anchor="middle" font-size="11" fill="#cfe0f2">(pairing mode)</text>
+  <rect x="322" y="110" width="16" height="22" rx="3" fill="#bbb" stroke="#555"/>
+  <text x="345" y="125" font-size="11" fill="#fff">USB-C</text>
+  <g font-size="12" fill="#fff" text-anchor="end">
+    <text x="520" y="99">GPIO4</text>
+    <text x="520" y="159">GPIO5</text>
+    <text x="520" y="324">GPIO3</text>
+  </g>
+  <circle cx="530" cy="95" r="4" fill="#ffd54f"/>
+  <circle cx="530" cy="155" r="4" fill="#ffd54f"/>
+  <circle cx="530" cy="320" r="4" fill="#ffd54f"/>
+  <!-- bottom power pins -->
+  <text x="380" y="350" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">5V</text>
+  <text x="460" y="350" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">GND</text>
+  <circle cx="380" cy="360" r="4" fill="#ffd54f"/>
+  <circle cx="460" cy="360" r="4" fill="#ffd54f"/>
+  <text x="380" y="333" text-anchor="middle" font-size="10" fill="#ffab91">(not 3V3!)</text>
+
+  <!-- 5V and GND pins -> rails -->
+  <path d="M380 360 V450" stroke="#d32f2f" stroke-width="3"/>
+  <circle cx="380" cy="450" r="5" fill="#d32f2f"/>
+  <path d="M460 360 V500" stroke="#222" stroke-width="3"/>
+  <circle cx="460" cy="500" r="5" fill="#222"/>
+  <path d="M240 450 H860" stroke="#d32f2f" stroke-width="3"/>
+  <path d="M240 500 H860" stroke="#222" stroke-width="3"/>
+  <text x="840" y="443" text-anchor="end" font-weight="bold" fill="#d32f2f">5 V</text>
+  <text x="840" y="520" text-anchor="end" font-weight="bold" fill="#222">GND</text>
+  <text x="250" y="535" font-size="11" fill="#555">(breadboard power rails)</text>
+
+  <!-- Capacitor across rails -->
+  <path d="M270 450 V468 M270 482 V500" stroke="#555" stroke-width="2"/>
+  <path d="M256 468 H284" stroke="#555" stroke-width="3"/>
+  <path d="M256 482 Q270 476 284 482" stroke="#555" stroke-width="3" fill="none"/>
+  <text x="252" y="466" text-anchor="end" font-size="12" fill="#d32f2f">+</text>
+  <text x="292" y="480" font-size="11" fill="#333">100 µF</text>
+  <circle cx="270" cy="450" r="4" fill="#d32f2f"/>
+  <circle cx="270" cy="500" r="4" fill="#222"/>
+
+  <!-- ===== Servos ===== -->
+  <rect x="690" y="70" width="170" height="95" rx="6" fill="#2b6cb0" stroke="#1a4170" stroke-width="2"/>
+  <text x="775" y="112" text-anchor="middle" font-weight="bold" fill="#fff">SG90 #1</text>
+  <text x="775" y="130" text-anchor="middle" font-size="12" fill="#e3edf8">LOCK servo</text>
+  <rect x="690" y="190" width="170" height="95" rx="6" fill="#2b6cb0" stroke="#1a4170" stroke-width="2"/>
+  <text x="775" y="232" text-anchor="middle" font-weight="bold" fill="#fff">SG90 #2</text>
+  <text x="775" y="250" text-anchor="middle" font-size="12" fill="#e3edf8">DOOR servo</text>
+
+  <!-- Signal wires (orange) -->
+  <path d="M530 95 H690" stroke="#ef8a00" stroke-width="3"/>
+  <path d="M530 155 H580 V215 H690" stroke="#ef8a00" stroke-width="3" fill="none"/>
+  <text x="610" y="88" text-anchor="middle" font-size="11" fill="#b36200">signal</text>
+  <text x="610" y="208" text-anchor="middle" font-size="11" fill="#b36200">signal</text>
+
+  <!-- Servo power: red bus x=640, brown bus x=665 -->
+  <path d="M690 120 H640 V450" stroke="#d32f2f" stroke-width="3" fill="none"/>
+  <path d="M690 240 H640" stroke="#d32f2f" stroke-width="3"/>
+  <circle cx="640" cy="240" r="4" fill="#d32f2f"/>
+  <circle cx="640" cy="450" r="5" fill="#d32f2f"/>
+  <path d="M690 145 H665 V500" stroke="#6d4c2f" stroke-width="3" fill="none"/>
+  <path d="M690 265 H665" stroke="#6d4c2f" stroke-width="3"/>
+  <circle cx="665" cy="265" r="4" fill="#6d4c2f"/>
+  <circle cx="665" cy="500" r="5" fill="#222"/>
+
+  <!-- ===== Door switch (optional) ===== -->
+  <path d="M530 320 H560" stroke="#2a6fdb" stroke-width="3"/>
+  <circle cx="563" cy="320" r="3" fill="#fff" stroke="#2a6fdb" stroke-width="2"/>
+  <path d="M566 320 L594 306" stroke="#2a6fdb" stroke-width="3"/>
+  <circle cx="597" cy="320" r="3" fill="#fff" stroke="#2a6fdb" stroke-width="2"/>
+  <path d="M600 320 H610 V500" stroke="#2a6fdb" stroke-width="3" fill="none"/>
+  <circle cx="610" cy="500" r="5" fill="#222"/>
+  <text x="582" y="285" text-anchor="middle" font-size="11" fill="#2a6fdb">reed / limit</text>
+  <text x="582" y="299" text-anchor="middle" font-size="11" fill="#2a6fdb">switch (optional)</text>
+
+  <!-- ===== Legend ===== -->
+  <g font-size="12" fill="#333">
+    <text x="30" y="565" font-weight="bold">SG90 wires:</text>
+    <rect x="120" y="555" width="22" height="6" fill="#6d4c2f"/><text x="148" y="563">brown = GND</text>
+    <rect x="250" y="555" width="22" height="6" fill="#d32f2f"/><text x="278" y="563">red = 5 V</text>
+    <rect x="370" y="555" width="22" height="6" fill="#ef8a00"/><text x="398" y="563">orange = signal</text>
+    <text x="30" y="588">• Wires crossing without a dot are not connected. Put the capacitor close to the servos.</text>
+    <text x="30" y="607">• No door switch? Leave GPIO3 unconnected and keep USE_DOOR_SENSOR = false.</text>
+  </g>
+</svg>
